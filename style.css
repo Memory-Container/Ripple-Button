@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+:root {
+    --accent-code: 57, 156, 255;
+    --accent: rgb(var(--accent-code));
+}
+@font-face {
+    font-family: 'Seven';
+    src: url(/TRUEMonospacedSevenSegment.ttf);
+}
+body, html {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(42, 42, 42);
+    height: 100%;
+    width: 100%;
+    transition: all 0.5s;
+}
+button {
+    position: relative;
+    display: inline-block;
+    background-color: var(--accent);
+    padding: 16px 32px;
+    border-radius: 5px;
+    outline: 0;
+    font-size: 24px;
+    border: 2px solid rgb(0, 80, 179);
+    color: white;
+    overflow: hidden;
+}
+span {
+    position: absolute;
+    border-radius: 50%;
+    background: #ffffff;
+    padding: 50%;
+    left: 0px;
+    top: 0px;
+    transform: translate(-50%, -50%) scale(1);
+    pointer-events: none;
+    animation: animate 0.5s linear infinite;
+}
+
+@keyframes animate {
+    from {
+        transform: translate(-50%, -50%) scale(0);
+        opacity: 0.7;
+    }
+    to {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0;
+    }
+
+}
